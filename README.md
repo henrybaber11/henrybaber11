@@ -126,21 +126,6 @@ More projects coming soon.
 
 ---
 
-## `05` — GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Inithenry67&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inithenry67&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Inithenry67&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
 ## `06` — Contact
 
 Interested in collaborating, discussing software, sharing ideas or providing feedback?
