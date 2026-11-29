@@ -124,8 +124,6 @@ A few areas I'm particularly interested in developing further:
 
 More projects coming soon.
 
----
-
 ## `06` — Contact
 
 Interested in collaborating, discussing software, sharing ideas or providing feedback?
